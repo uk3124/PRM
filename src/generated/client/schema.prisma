@@ -1,0 +1,326 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider   = "prisma-client-js"
+  output     = "../src/generated/client"
+  engineType = "library"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  DEV_ADMIN
+  BUSINESS_ADMIN
+  PARTNER_USER
+}
+
+model User {
+  id            String    @id @default(cuid())
+  name          String?
+  email         String?   @unique
+  emailVerified DateTime?
+  image         String?
+  password      String?
+  role          Role      @default(PARTNER_USER)
+  permissions   String    @default("") // Comma-separated keys for granular access (e.g. "access:content")
+  sfContactId   String?   @unique // Salesforce Contact ID
+  accounts      Account[]
+  sessions      Session[]
+
+  partnerProfile PartnerProfile?
+  deals          Deal[]
+  chatSessions   ChatSession[]
+
+  errorLogs       ErrorLog[]
+  analyticsEvents AnalyticsEvent[]
+  activityLogs    ActivityLog[]
+  reports         Report[]
+  dashboards      Dashboard[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  auditActorLogs  AuditLog[] @relation("ActorAudit")
+  auditTargetLogs AuditLog[] @relation("TargetAudit")
+}
+
+// Chat History Models
+model ChatSession {
+  id       String        @id @default(cuid())
+  title    String        @default("New Chat")
+  userId   String
+  user     User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  messages ChatMessage[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model ChatMessage {
+  id        String      @id @default(cuid())
+  sessionId String
+  session   ChatSession @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  role      String // 'user' or 'assistant'
+  content   String
+
+  createdAt DateTime @default(now())
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  action    String
+  actorId   String
+  targetId  String?
+  metadata  String?
+  createdAt DateTime @default(now())
+
+  actor  User  @relation("ActorAudit", fields: [actorId], references: [id])
+  target User? @relation("TargetAudit", fields: [targetId], references: [id])
+}
+
+model Deal {
+  id              String  @id @default(cuid())
+  title           String
+  description     String
+  amount          Float
+  company         String
+  contactName     String
+  contactEmail    String
+  status          String  @default("PENDING") // PENDING, APPROVED, REJECTED, NEGOTIATION
+  attachments     Json? // JSON array of file URLs/metadata
+  sfOpportunityId String? @unique // Salesforce Opportunity ID
+
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model PartnerProfile {
+  id          String  @id @default(cuid())
+  companyName String
+  partnerType String // e.g. Reseller, Distributor
+  region      String?
+  sfAccountId String? @unique // Salesforce Account ID
+  tier        String  @default("Registered") // Silver, Gold, Platinum
+  status      String  @default("Active") // Active, Inactive, Pending
+
+  userId String @unique
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+  user         User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+}
+
+// Partner Portal Content Models
+
+model CarouselSlide {
+  id          String  @id @default(cuid())
+  title       String
+  subtitle    String?
+  description String?
+  imageUrl    String
+  ctaText     String?
+  ctaLink     String?
+  order       Int     @default(0)
+  active      Boolean @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model PortalWidget {
+  id          String  @id @default(cuid())
+  title       String
+  description String?
+  imageUrl    String?
+  linkUrl     String
+  category    String? // e.g. "Training", "Marketing", "Resources"
+  order       Int     @default(0)
+  active      Boolean @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model QuickAction {
+  id      String  @id @default(cuid())
+  title   String
+  icon    String? // Icon name or emoji
+  linkUrl String
+  bgColor String  @default("#00A4D9") // Infoblox cyan
+  order   Int     @default(0)
+  active  Boolean @default(true)
+  roles   String  @default("PARTNER_USER") // Comma-separated roles
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Form {
+  id          String           @id @default(cuid())
+  title       String
+  description String?
+  schema      Json // The JSON definition from FormBuilder
+  status      String           @default("DRAFT") // DRAFT, PUBLISHED, ARCHIVED
+  partnerType String? // Target specific partner type (e.g. "Reseller", "Distributor")
+  createdAt   DateTime         @default(now())
+  updatedAt   DateTime         @updatedAt
+  submissions FormSubmission[]
+}
+
+model FormSubmission {
+  id          String   @id @default(cuid())
+  formId      String
+  form        Form     @relation(fields: [formId], references: [id], onDelete: Cascade)
+  data        Json // The submitted data
+  submittedBy String // User ID (or relation if we have User model linked)
+  createdAt   DateTime @default(now())
+}
+
+model Page {
+  id             String  @id @default(cuid())
+  slug           String  @unique
+  title          String
+  content        String // HTML/JSON content
+  published      Boolean @default(false)
+  targetRoles    String? // Comma-separated roles (e.g. "DEV_ADMIN,PARTNER_USER")
+  targetPartners String? // Comma-separated partner types (e.g. "Reseller,Distributor")
+
+  navigationItem NavigationItem?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model NavigationItem {
+  id               String  @id @default(cuid())
+  label            String
+  slug             String? // Internal slug for pages (matches Page.slug)
+  externalUrl      String? // External URL (optional, for links outside portal)
+  icon             String? // Icon identifier
+  order            Int     @default(0)
+  active           Boolean @default(true)
+  visibilityFilter String? // Salesforce-style filter: e.g. 'tier IN ("Gold", "Platinum")'
+
+  parentId String?
+  parent   NavigationItem?  @relation("NavChildren", fields: [parentId], references: [id])
+  children NavigationItem[] @relation("NavChildren")
+
+  pageId String? @unique
+  page   Page?   @relation(fields: [pageId], references: [id])
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model DocumentEmbedding {
+  id        String @id @default(cuid())
+  content   String
+  source    String // e.g. "Page: /partner/resources", "Widget: Threat Intel"
+  embedding String // Storing generic vector as string (JSON) for SQLite compatibility
+
+  // Access Control
+  targetRoles    String? // Comma-separated roles (e.g. "DEV_ADMIN,PARTNER_USER")
+  targetPartners String? // Comma-separated partner types
+
+  createdAt DateTime @default(now())
+}
+
+model ErrorLog {
+  id        String   @id @default(cuid())
+  message   String
+  stack     String?
+  context   String?
+  severity  String   @default("ERROR")
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id])
+  createdAt DateTime @default(now())
+}
+
+model AnalyticsEvent {
+  id        String   @id @default(cuid())
+  eventType String
+  path      String
+  metadata  Json?
+  userId    String?
+  user      User?    @relation(fields: [userId], references: [id])
+  sessionId String?
+  createdAt DateTime @default(now())
+}
+
+model ActivityLog {
+  id        String   @id @default(cuid())
+  action    String
+  entity    String
+  entityId  String
+  details   Json?
+  actorId   String
+  actor     User     @relation(fields: [actorId], references: [id])
+  createdAt DateTime @default(now())
+}
+
+model Dashboard {
+  id          String   @id @default(cuid())
+  title       String
+  description String?
+  layout      Json?
+  reports     Report[]
+  userId      String
+  user        User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Report {
+  id          String      @id @default(cuid())
+  title       String
+  description String?
+  queryConfig Json
+  type        String      @default("TABLE")
+  userId      String
+  user        User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  dashboards  Dashboard[]
+  createdAt   DateTime    @default(now())
+  updatedAt   DateTime    @updatedAt
+}

@@ -1,0 +1,202 @@
+[2026-01-26T07:28:28.063Z] Stream Error
+Error: Invalid prompt: The messages do not match the ModelMessage[] schema.
+Stack: AI_InvalidPromptError: Invalid prompt: The messages do not match the ModelMessage[] schema.
+    at standardizePrompt (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2052:15)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6258:39)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T08:27:12.865Z] Stream Error
+Error: Invalid prompt: The messages do not match the ModelMessage[] schema.
+Stack: AI_InvalidPromptError: Invalid prompt: The messages do not match the ModelMessage[] schema.
+    at standardizePrompt (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2052:15)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6258:39)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T08:42:46.616Z] Stream Error
+Error: Invalid prompt: The messages do not match the ModelMessage[] schema.
+Stack: AI_InvalidPromptError: Invalid prompt: The messages do not match the ModelMessage[] schema.
+    at standardizePrompt (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2052:15)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6258:39)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T21:14:03.969Z] Stream Error
+Error: Invalid prompt: The messages do not match the ModelMessage[] schema.
+Stack: AI_InvalidPromptError: Invalid prompt: The messages do not match the ModelMessage[] schema.
+    at standardizePrompt (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2052:15)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6258:39)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T21:22:04.304Z] Stream Error
+Error: Invalid prompt: The messages do not match the ModelMessage[] schema.
+Stack: AI_InvalidPromptError: Invalid prompt: The messages do not match the ModelMessage[] schema.
+    at standardizePrompt (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2052:15)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6258:39)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T21:22:33.442Z] Stream Error
+Error: Invalid prompt: The messages do not match the ModelMessage[] schema.
+Stack: AI_InvalidPromptError: Invalid prompt: The messages do not match the ModelMessage[] schema.
+    at standardizePrompt (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2052:15)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6258:39)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T21:40:29.263Z] Stream Error
+Error: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Stack: AI_APICallError: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2923:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async postToApi (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2796:36)
+    at async GoogleGenerativeAILanguageModel.doStream (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_@ai-sdk_google_dist_index_mjs_518afc74._.js:1102:54)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6456:45)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+    at async _retryWithExponentialBackoff (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2412:16)
+    at async streamStep (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6414:112)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6780:17)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T21:45:12.038Z] Stream Error
+Error: models/gemini-1.5-pro-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Stack: AI_APICallError: models/gemini-1.5-pro-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2923:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async postToApi (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2796:36)
+    at async GoogleGenerativeAILanguageModel.doStream (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_@ai-sdk_google_dist_index_mjs_518afc74._.js:1102:54)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6456:45)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+    at async _retryWithExponentialBackoff (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2412:16)
+    at async streamStep (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6414:112)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6780:17)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T21:46:19.020Z] Stream Error
+Error: models/gemini-1.5-pro-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Stack: AI_APICallError: models/gemini-1.5-pro-latest is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2923:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async postToApi (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2796:36)
+    at async GoogleGenerativeAILanguageModel.doStream (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_@ai-sdk_google_dist_index_mjs_518afc74._.js:1102:54)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6456:45)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+    at async _retryWithExponentialBackoff (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2412:16)
+    at async streamStep (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6414:112)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6780:17)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T21:47:25.488Z] Stream Error
+Error: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Stack: AI_APICallError: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2923:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async postToApi (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2796:36)
+    at async GoogleGenerativeAILanguageModel.doStream (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_@ai-sdk_google_dist_index_mjs_518afc74._.js:1102:54)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6456:45)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+    at async _retryWithExponentialBackoff (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2412:16)
+    at async streamStep (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6414:112)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6780:17)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T21:47:51.049Z] Stream Error
+Error: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Stack: AI_APICallError: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2923:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async postToApi (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2796:36)
+    at async GoogleGenerativeAILanguageModel.doStream (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_@ai-sdk_google_dist_index_mjs_518afc74._.js:1102:54)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6456:45)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+    at async _retryWithExponentialBackoff (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2412:16)
+    at async streamStep (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6414:112)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6780:17)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T21:48:58.875Z] Stream Error
+Error: models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Stack: AI_APICallError: models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2923:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async postToApi (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2796:36)
+    at async GoogleGenerativeAILanguageModel.doStream (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_@ai-sdk_google_dist_index_mjs_518afc74._.js:1102:54)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6456:45)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+    at async _retryWithExponentialBackoff (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2412:16)
+    at async streamStep (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6414:112)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6780:17)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T21:51:01.984Z] Stream Error
+Error: models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Stack: AI_APICallError: models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2923:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async postToApi (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2796:36)
+    at async GoogleGenerativeAILanguageModel.doStream (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_@ai-sdk_google_dist_index_mjs_518afc74._.js:1102:54)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6456:45)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+    at async _retryWithExponentialBackoff (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2412:16)
+    at async streamStep (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6414:112)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6780:17)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T21:51:10.785Z] Stream Error
+Error: models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Stack: AI_APICallError: models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2923:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async postToApi (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2796:36)
+    at async GoogleGenerativeAILanguageModel.doStream (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_@ai-sdk_google_dist_index_mjs_518afc74._.js:1102:54)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6456:45)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+    at async _retryWithExponentialBackoff (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2412:16)
+    at async streamStep (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6414:112)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6780:17)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T21:51:45.627Z] Stream Error
+Error: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-exp
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-exp
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-exp
+Please retry in 14.357266932s.
+Stack: AI_RetryError: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-exp
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-exp
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-exp
+Please retry in 14.357266932s.
+    at _retryWithExponentialBackoff (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2427:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async streamStep (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6414:112)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6780:17)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T21:52:45.521Z] Stream Error
+Error: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-exp
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-exp
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-exp
+Please retry in 14.46051688s.
+Stack: AI_RetryError: Failed after 3 attempts. Last error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-exp
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-2.0-flash-exp
+* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-2.0-flash-exp
+Please retry in 14.46051688s.
+    at _retryWithExponentialBackoff (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2427:19)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async streamStep (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6414:112)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6780:17)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
+[2026-01-26T21:55:18.532Z] Stream Error
+Error: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Stack: AI_APICallError: models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+    at /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2923:24
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async postToApi (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_f7c67d03._.js:2796:36)
+    at async GoogleGenerativeAILanguageModel.doStream (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_@ai-sdk_google_dist_index_mjs_518afc74._.js:1102:54)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6456:45)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+    at async _retryWithExponentialBackoff (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2412:16)
+    at async streamStep (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6414:112)
+    at async fn (/Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:6780:17)
+    at async /Users/upathan/Library/CloudStorage/OneDrive-InfobloxInc/Umar/Antigravity/PRM/.next/dev/server/chunks/3a621_ai_dist_index_mjs_02749594._.js:2205:28
+---
